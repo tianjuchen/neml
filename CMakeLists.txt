@@ -1,4 +1,4 @@
-CMAKE_MINIMUM_REQUIRED(VERSION 3.1)
+CMAKE_MINIMUM_REQUIRED(VERSION 3.5)
 project(NEML LANGUAGES CXX)
 
 ### Version ###
@@ -103,6 +103,13 @@ endif()
 ### PYTHON BINDINGS ###
 # Do some tricky things for the python package
 option(PYTHON_PACKAGE "Generate a build for a python package, should be OFF except in setupy.py" OFF)
+if (PYTHON_PACKAGE)
+    if (APPLE)
+        set(CMAKE_INSTALL_RPATH "@loader_path")
+    else()
+        set(CMAKE_INSTALL_RPATH "$ORIGIN")
+    endif()
+endif()
 
 option(WRAP_PYTHON "Generate a pybind11 wrapper" OFF)
 if (WRAP_PYTHON)

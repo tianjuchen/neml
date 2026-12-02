@@ -1,8 +1,6 @@
 # NEML: the Nuclear Engineering material Model Library
 
-[![Documentation Status](https://readthedocs.org/projects/neml/badge/?version=stable)](https://neml.readthedocs.io/en/stable/) ![Test Status](https://github.com/Argonne-National-Laboratory/neml/workflows/tests/badge.svg?branch=master)
-
-[![Documentation Status](https://readthedocs.org/projects/neml/badge/?version=dev)](https://neml.readthedocs.io/en/dev/) ![Test Status](https://github.com/Argonne-National-Laboratory/neml/workflows/tests/badge.svg?branch=dev)
+[![Documentation Status](https://readthedocs.org/projects/neml/badge/?version=main)](https://neml.readthedocs.io/en/dev/) ![Test Status](https://github.com/Argonne-National-Laboratory/neml/workflows/tests/badge.svg?branch=main)
 
 NEML (the Nuclear Engineering Material model Library) is a tool for creating
 and running structural material models.
@@ -19,7 +17,7 @@ For example, a model might piece together a temperature-dependent elasticity
 model, a yield surface, a flow rule, and several hardening rules.
 Each of these submodels is independent of the other objects
 so that, for example, switching from conventional J2 plasticity
-to a J2 theory requires only a one line change in an input file,
+to a non-J2 theory requires only a one line change in an input file,
 if the model is already implemented, or a relatively small amount of coding
 to add the new yield surface if it has not been implemented.
 All of these objects are interchangeable.
